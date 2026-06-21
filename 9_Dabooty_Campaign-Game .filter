@@ -1,0 +1,1554 @@
+#===============================================================================================================
+#
+#   Soilsiu's Endgame Mapping Filter - for Path of Exile 2
+#
+#===============================================================================================================
+# GAME VERSION:  0.5.0
+# TYPE:     Campaign
+# AUTHOR:   Soilsiu
+#------------------------------------
+# INSTALLATION:
+#   1) %userprofile%/Documents/My Games/Path of Exile
+#   2) INGAME: Escape > Options > UI > Scroll down > Select filter
+#===============================================================================================================
+#
+#===============================================================================================================
+#
+#   Section - Overrides/Show Above ALL
+#
+#---------------------------------------------------------------------------------------------------------------
+
+#Show
+#    BaseType "Sinister Quarterstaff"
+#    Corrupted False
+#    Identified False
+#    Rarity Magic
+#    MinimapIcon 1 Green Star
+#    PlayEffect Green Temp
+#    SetFontSize 32
+#    SetTextColor 0 255 170 255
+#    SetBorderColor 0 255 170 255
+#    SetBackgroundColor 0 0 0 255
+
+#Show
+#    BaseType "Sinister Quarterstaff"
+#    Identified False
+#    Rarity Normal
+#    MinimapIcon 1 Green Star
+#    PlayEffect Green Temp
+#    SetFontSize 30
+#    SetTextColor 0 255 170 255
+#    SetBorderColor 0 255 170 255
+#    SetBackgroundColor 0 0 0 255
+
+# -----------------
+# New Class stuff
+# -----------------
+
+#Show
+#    BaseType "Gelid Staff" "Chiming Staff"
+#    Identified False
+#    MinimapIcon 1 Green Star
+#    PlayEffect Green Temp
+#    SetFontSize 30
+#    SetTextColor 0 255 170 255
+#    SetBorderColor 0 255 170 255
+#    SetBackgroundColor 0 0 0 255
+
+#Show
+#    BaseType "Runeforged Sirenscale Gloves" "Sirenscale Gloves" "Sekhema Sandals" "Rawhide Belt"
+#    Identified False
+#    MinimapIcon 1 Green Star
+#    PlayEffect Green Temp
+#    SetFontSize 30
+#    SetTextColor 0 255 170 255
+#    SetBorderColor 0 255 170 255
+#    SetBackgroundColor 0 0 0 255
+
+#===============================================================================================================
+#
+#   Section - Quest Items
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Class "Instance Local Items" "Quest Items"
+    MinimapIcon 1 Grey Square 
+    SetFontSize 35
+    SetTextColor 200 255 200 255
+    SetBorderColor 200 255 200 255
+    SetBackgroundColor 0 0 0 255
+
+#===============================================================================================================
+#
+#   Section - Keys and Trials
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Pinnacle Keys
+Show
+    Class "Pinnacle Keys"
+    PlayAlertSound 8 200
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+    SetFontSize 33
+    SetTextColor 0 255 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 0 30 0 255
+
+# Vault Keys
+Show
+    Class "Vault Keys"
+    PlayAlertSound 6 100
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+    SetFontSize 30
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 255
+
+# Expedition Logbooks
+Show
+    Class "Expedition Logbook"
+    PlayEffect Orange
+    MinimapIcon 1 Orange Pentagon
+    SetFontSize 30
+    SetTextColor 255 150 50 255
+    SetBorderColor 255 150 50 255
+    SetBackgroundColor 45 15 0 255
+
+# Barya, Ultimatum, Keys
+Show
+    BaseType "Barya" "Ultimatum" "Gold Key" "Silver Key" "Bronze Key"
+    PlayEffect White
+    MinimapIcon 2 White Circle
+    SetFontSize 30
+    SetTextColor 220 190 255 255
+    SetBorderColor 220 190 255 180
+    SetBackgroundColor 30 15 50 255
+
+#===============================================================================================================
+#
+#   Section - Gold
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+StackSize >= 5000
+BaseType "Gold"
+	PlayEffect Orange Temp
+	MinimapIcon 0 Orange Cross
+    SetFontSize 32
+	SetTextColor 200 175 0 255
+	SetBorderColor 200 175 0 255
+    SetBackgroundColor 0 0 0 255
+
+Show
+StackSize >= 2500
+BaseType "Gold"
+	PlayEffect Orange Temp
+	MinimapIcon 0 Orange Cross
+    SetFontSize 30
+	SetTextColor 200 175 0 255
+	SetBorderColor 200 175 0 255
+    SetBackgroundColor 0 0 0 255
+    
+Show
+StackSize >= 1000
+BaseType "Gold"
+	PlayEffect Orange Temp
+    MinimapIcon 1 Orange Cross
+    SetFontSize 30
+	SetTextColor 200 175 0 225
+	SetBorderColor 200 175 0 225
+    SetBackgroundColor 0 0 0 200
+
+Show
+StackSize >= 500
+BaseType "Gold"
+	PlayEffect Orange Temp
+    SetFontSize 30
+	SetTextColor 200 175 0 225
+	SetBorderColor 200 175 0 225
+    SetBackgroundColor 0 0 0 200
+
+#### Shows all Gold
+Show
+BaseType == "Gold"
+    SetFontSize 30
+	SetTextColor 200 175 0 175
+    SetBorderColor 0 0 0 0
+    SetBackgroundColor 0 0 0 0
+
+#===============================================================================================================
+#
+#   Section - Currency - S Tier
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Mirror
+Show
+	Class == "Stackable Currency" "Incubators" "Augment" "Omen"
+	BaseType == "Mirror of Kalandra" "Hinekora's Lock" "Aldur's Legacy" "Raven-Touched Shard"
+    PlayAlertSound 3 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+    SetFontSize 45
+    SetTextColor 0 255 180 255
+    SetBorderColor 0 255 180 255
+    SetBackgroundColor 255 255 255 255
+    SetBackgroundColor 0 0 0 255
+
+# S-Tier Currency
+Show
+    Class == "Stackable Currency" "Incubators" "Augment" "Omen"
+    BaseType == "Divine Orb" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Jeweller's Orb" "Amanamu's Gaze" "Kurgal's Gaze" "Tecrod's Gaze" "Altered Collarbone" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib" "Architect's Orb" "Crystallised Corruption" "Fracturing Orb" "Orb of Extraction" "Preserved Collarbone" "Preserved Cranium" "Vaal Blacksmith's Infuser" "Vaal Catalysing Infuser" "Vaal Cultivation Orb"
+    PlayAlertSound 3 300
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+    SetFontSize 40
+    SetTextColor 0 255 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 100 100 100 255
+
+#===============================================================================================================
+#
+#   Section - Currency - A Tier
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Class "Stackable Currency"
+    BaseType "Greater Chaos Orb" "Greater Exalted Orb" "Orb of Annulment" "Perfect Regal Orb" "Perfect Orb of Transmutation" "Perfect Orb of Augmentation" 
+    PlayAlertSound 5 200
+    PlayEffect Green Temp
+    MinimapIcon 1 Green Cross
+    SetFontSize 35
+    SetTextColor 0 225 0 255
+    SetBorderColor 0 225 0 255
+    SetBackgroundColor 0 50 0 255
+
+#===============================================================================================================
+#
+#   Section - Currency - B Tier
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Class "Stackable Currency"
+    BaseType "Chaos Orb" "Exalted Orb" "Vaal Orb" "Greater Jeweller's Orb" "Gemcutter's Prism" "Glassblower's Bauble"
+    PlayAlertSound 5 150
+    PlayEffect Green Temp
+    MinimapIcon 1 Green Pentagon
+    SetFontSize 30
+    SetTextColor 0 200 0 255
+    SetBorderColor 0 200 0 255
+    SetBackgroundColor 10 40 0 225
+
+#===============================================================================================================
+#
+#   Section - Currency - C Tier
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Useful
+Show
+    Class "Stackable Currency"
+    BaseType "Orb of Alchemy" "Regal Orb" "Orb of Chance" "Exotic Coinage" "Artificer's Orb" "Greater Orb of Transmutation" "Greater Orb of Augmentation" "Lesser Jeweller's Orb"
+    PlayEffect Yellow Temp
+    MinimapIcon 2 Yellow Raindrop
+    SetFontSize 30
+    SetTextColor 150 210 0 255
+    SetBorderColor 150 210 0 255
+    SetBackgroundColor 55 75 25 225
+
+# Scrap
+Show
+    Class "Stackable Currency"
+    BaseType "Armourer's Scrap" "Blacksmith's Whetstone" "Arcanist's Etcher" "Orb of Transmutation" "Orb of Augmentation" 
+    PlayEffect Yellow Temp
+    MinimapIcon 2 Yellow Raindrop
+    SetFontSize 30
+    SetTextColor 160 190 60 255
+    SetBorderColor 160 190 60 255
+    SetBackgroundColor 40 70 15 225
+
+# Shard
+Show
+    Class "Stackable Currency"
+    BaseType "Shard"
+    PlayEffect Yellow Temp
+    MinimapIcon 2 Yellow Raindrop
+    SetFontSize 30
+    SetTextColor 150 170 60 235
+    SetBorderColor 150 170 60 235
+    SetBackgroundColor 35 30 5 200
+
+# Wisdom
+Show
+    Class "Stackable Currency"
+    BaseType "Scroll of Wisdom"
+    SetFontSize 30
+    SetTextColor 190 170 120 200
+    SetBorderColor 190 170 120 200
+    SetBackgroundColor 0 0 0 200
+
+#===============================================================================================================
+#
+#   Section - Endgame League Activites Currency Drops Augments Omens Runes 
+#
+#---------------------------------------------------------------------------------------------------------------
+ 
+Show 
+	BaseType "An Audience with the King" "Breachstone" "Call of the Shadows" "Head of the King" "Idol of Estazunti" "Raven's Reflection" "The Triskelion Reforged" "Breachlord Sac" "Cowardly Fate" "Deadly Fate" "Origin Cradle" "Origin Spark" "Simulacrum" "Victorious Fate" "Kulemak's Invitation" "The Trialmaster's Reliquary Key" "Azmeri Reliquary Key" "Zarokh's Reliquary Key: Against the Darkness" "Tangmazu's Reliquary Key" "Xesht's Reliquary Key" "Origin Core" "The Arbiter's Reliquary Key" "Olroth's Reliquary Key" "Faded Crisis Fragment" "Ritualistic Reliquary Key" "Weathered Crisis Fragment" "Ancient Crisis Fragment" "Twilight Reliquary Key" "Simulacrum Splinter"
+    PlayAlertSound 1 200
+	PlayEffect Red
+	MinimapIcon 0 Red Hexagon
+    SetFontSize 32
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 220 0 255 255
+
+Show
+    BaseType "Aldur's Saga" "Perfect Flux" "Expedition Logbook" "Thaumaturgic Flux (Level 20)" "Uhtred's Saga" "Olroth's Saga" "Thaumaturgic Flux (Level 8)" "Void Flux" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 9)" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Medved's Saga" "Thaumaturgic Flux (Level 13)" "Blazing Flux" "Chilling Flux" "Crackling Flux" "Vorana's Saga" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 18)"
+    PlayAlertSound 3 100
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+    SetFontSize 30
+    SetTextColor 0 255 200 255
+    SetBorderColor 0 255 200 255
+    SetBackgroundColor 0 0 0 255
+
+Show
+    Class "Augment"
+    PlayAlertSound 3 100
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+    SetFontSize 30
+    SetTextColor 0 255 200 255
+    SetBorderColor 0 255 200 255
+    SetBackgroundColor 0 0 0 255
+
+# Omens Catch-All
+Show
+    Class "Omen"
+    PlayAlertSound 3 100
+    PlayEffect Purple Temp
+    MinimapIcon 2 Purple Moon
+    SetFontSize 30
+    SetTextColor 180 80 200 255
+    SetBorderColor 180 80 200 255
+    SetBackgroundColor 0 0 0 255
+
+# Abyss Catch All
+Show
+    BaseType "Wombgift" "Ancient Jawbone" "Ancient Rib" "Ulaman's Gaze" "Tecrod's Gaze" "Altered Collarbone" "Preserved Cranium" "Preserved Collarbone" "Amanamu's Gaze" "Gnawed Collarbone" "Preserved Rib" "Gnawed Jawbone" "Preserved Jawbone" "Gnawed Rib"
+    PlayAlertSound 3 100
+    PlayEffect Purple Temp
+    MinimapIcon 2 Purple Moon
+    SetFontSize 30
+    SetTextColor 180 80 200 255
+    SetBorderColor 180 80 200 255
+    SetBackgroundColor 0 0 0 255
+
+Show
+	Class "Incubators" "Stackable Currency"
+	BaseType "Breach Splinter" "Petition Splinter" "Runic Splinter" "Simulacrum Splinter" "Verisium"
+	PlayAlertSound 3 100
+	PlayEffect Pink
+	MinimapIcon 0 Pink Pentagon
+	SetFontSize 30
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 255 0 255 150
+
+Show
+    Class "Stackable Currency"
+    BaseType "Catalyst" "Liquid " "Alloy" "Ore" "Essence" "Flux" "Idol" "Soul Core" "Crest of the" "Wombgift" "Animus" 
+    PlayAlertSound 3 100
+    PlayEffect Purple Temp
+    MinimapIcon 2 Purple Moon
+    SetFontSize 30
+    SetTextColor 150 65 65 255
+    SetBorderColor 0 0 0 200
+    SetBackgroundColor 0 0 0 255
+
+Show
+    Class "Incubators"
+    PlayAlertSound 3 100
+    PlayEffect Grey Temp
+    MinimapIcon 2 Grey Raindrop
+    SetFontSize 30
+    SetTextColor 220 190 175 255
+    SetBorderColor 220 190 175 255
+    SetBackgroundColor 0 0 0 255
+
+# Stackable Currency Safety Net
+Show
+    Class "Stackable Currency"
+    PlayAlertSound 3 100
+    PlayEffect Grey
+    MinimapIcon 1 Grey Circle
+    SetFontSize 30
+    SetTextColor 210 185 140 255
+    SetBorderColor 210 185 140 255
+    SetBackgroundColor 0 0 0 255
+
+Show
+    Class "Currency" 
+    PlayAlertSound 3 100
+    PlayEffect Grey Temp
+    MinimapIcon 2 Grey Raindrop
+    SetFontSize 30
+    SetTextColor 220 190 175 255
+    SetBorderColor 220 190 175 255
+    SetBackgroundColor 0 0 0 255
+
+#===============================================================================================================
+#
+#   Section - Mapping - Waystones
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# T15+
+Show
+    Class Waystones
+    WaystoneTier >= 15
+    PlayAlertSound 10 150
+    PlayEffect Green
+    MinimapIcon 1 Green Pentagon
+    SetFontSize 33
+    SetTextColor 0 255 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 0 40 0 255
+
+# T10+
+Show
+    Class Waystones
+    WaystoneTier >= 10
+    PlayAlertSound 10 100
+    PlayEffect Green Temp
+    MinimapIcon 2 Green Pentagon
+    SetFontSize 30
+    SetTextColor 50 200 70 255
+    SetBorderColor 50 200 70 255
+    SetBackgroundColor 10 35 5 255
+
+# T6+
+Show
+    Class Waystones
+    WaystoneTier >= 6
+    PlayEffect Green Temp
+    MinimapIcon 2 Green Pentagon
+    SetFontSize 30
+    SetTextColor 40 155 55 255
+    SetBorderColor 40 155 55 255
+    SetBackgroundColor 5 25 5 255
+
+# T1+
+Show
+    Class Waystones
+    WaystoneTier >= 1
+    MinimapIcon 2 Green Pentagon
+    SetFontSize 30
+    SetTextColor 55 120 55 255
+    SetBorderColor 55 120 55 255
+    SetBackgroundColor 5 15 5 255
+
+# Catch-All
+Show
+    Class Waystones
+    MinimapIcon 2 Green Pentagon
+    SetFontSize 30
+    SetTextColor 40 90 40 200
+    SetBorderColor 0 0 0 200
+    SetBackgroundColor 5 10 5 150
+
+#===============================================================================================================
+#
+#   Section - Mapping - Fragments and Tablets
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    BaseType == "The Trialmaster's Reliquary Key" "Azmeri Reliquary Key" "Zarokh's Reliquary Key: Against the Darkness" "Tangmazu's Reliquary Key" "Xesht's Reliquary Key"
+    PlayAlertSound 7 300
+    PlayEffect Green
+    MinimapIcon 1 Green Pentagon
+    SetFontSize 35
+    SetTextColor 0 225 0 255
+    SetBorderColor 0 225 0 255
+    SetBackgroundColor 255 255 255 255
+
+Show
+    Class "Map Fragments" 
+    PlayAlertSound 7 200
+    PlayEffect Green
+    MinimapIcon 1 Green Pentagon
+    SetFontSize 30
+    SetTextColor 0 200 0 255
+    SetBorderColor 0 200 0 255
+    SetBackgroundColor 200 200 200 200
+
+Show
+    Class "Tablet"
+    PlayAlertSound 7 200
+    PlayEffect Green
+    MinimapIcon 1 Green Pentagon
+    SetFontSize 30
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 50 0 255
+    SetBackgroundColor 100 255 100 200
+
+Show
+    Class "Fragment"
+    PlayAlertSound 7 200
+    PlayEffect Green
+    MinimapIcon 1 Green Pentagon
+    SetFontSize 30
+    SetTextColor 0 200 0 255
+    SetBorderColor 0 200 0 255
+    SetBackgroundColor 200 200 200 200
+
+#===============================================================================================================
+#
+#   Section - Mapping - Relics
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Class Relics
+    PlayEffect White Temp
+    MinimapIcon 2 White UpsideDownHouse
+    SetFontSize 30
+    SetTextColor 160 160 200 255
+    SetBorderColor 160 160 200 150
+    SetBackgroundColor 15 15 25 255
+
+#===============================================================================================================
+#
+#   Section - Gems - Lineage
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# S-Tier
+Show
+    Class == "Support Gems"
+    BaseType == "Brutus' Brain" "Tecrod's Revenge" "Dialla's Desire" "Xoph's Pyre" "Esh's Radiance" "Tul's Stillness" "Uul-Netol's Embrace" "Rakiata's Flow" "Rigwald's Ferocity" "Uhtred's Exodus" "Uhtred's Omen" "Uhtred's Augury" "Garukhan's Resolve" "Amanamu's Tithe" "Arbiter's Ignition" "Catha's Brilliance" "Seraph's Heart" "Breachlord's Amalgam" "Uhtred's Constellation" "Vorana's Siege" "Olroth's Conviction" "Her Declaration"
+    PlayAlertSound 6 250
+    PlayEffect Red
+    MinimapIcon 1 Red Star
+    SetFontSize 40
+    SetTextColor 255 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 0 0 0 255
+
+# A-Tier
+Show
+    Class == "Support Gems"
+    BaseType == "Atalui's Bloodletting" "Ailith's Chimes" "Sione's Temper" "Ixchel's Torment" "Atziri's Communion" "Dreamer's Knell" "Khatal's Rejuvenation" "Atziri's Call" "Zerphi's Infamy" "Helbrym's Hide" "Eonyr's Thunder" "Tangmazu's Thurible" "Trickster's Shard" "Esh's Prowess"
+    PlayAlertSound 6 200
+    PlayEffect Red
+    MinimapIcon 1 Red Star
+    SetFontSize 34
+    SetTextColor 255 50 50 255
+    SetBorderColor 255 50 50 255
+    SetBackgroundColor 100 100 100 255
+
+# B-Tier
+Show
+    Class == "Support Gems"
+    BaseType == "Ahn's Citadel" "Uruk's Smelting" "Doedre's Undoing" "Arjun's Medal" "Romira's Requital" "Atziri's Allure" "Zarokh's Refrain" "Oisin's Oath" "Hayoxi's Fulmination" "Atziri's Impatience" "Zarokh's Revolt" "Arbiter's Reach" "Tul's Avalanche" "Uhtred's Rite" "Medved's Felling" "Styrn's Mountain" "Styrn's Ferocity" "Olroth's Hubris" "Prototype Seventeen"
+    PlayAlertSound 6 150
+    PlayEffect Red
+    MinimapIcon 1 Red Star
+    SetFontSize 33
+    SetTextColor 255 70 70 255
+    SetBorderColor 255 70 70 255
+    SetBackgroundColor 140 140 140 255
+
+# C-Tier
+Show
+    Class == "Support Gems"
+    BaseType == "Einhar's Beastrite" "Vilenta's Propulsion" "Paquate's Pact" "Ratha's Assault" "Kaom's Madness" "Tawhoa's Tending" "Dominus' Grasp" "Kalisa's Crescendo" "Daresso's Passion" "Tacati's Ire" "Kurgal's Leash" "Kulemak's Dominion" "Varashta's Blessing" "Arakaali's Lust" "Xibaqua's Rending" "Tasalio's Rhythm" "Guatelitzi's Ablation" "Morgana's Tempest" "Bhatair's Vengeance" "Cirel's Cultivation" "Vruun's Aftermath" "Vruun's Inevitability"
+    PlayAlertSound 6 100
+    PlayEffect Red
+    MinimapIcon 1 Red Star
+    SetFontSize 32
+    SetTextColor 255 90 90 255
+    SetBorderColor 255 90 90 255
+    SetBackgroundColor 160 160 160 255
+
+# Lineage Catch-All
+Show
+    Class "Skill Gems" "Support Gems"
+    BaseType "Ailith's Chimes" "Amanamu's Tithe" "Arbiter's Ignition" "Arbiter's Reach" "Arakaali's Lust" "Arjun's Medal" "Ahn's Citadel" "Atalui's Bloodletting" "Atziri's Allure" "Atziri's Call" "Atziri's Communion" "Atziri's Impatience" "Bhatair's Vengeance" "Breachlord's Amalgam" "Brutus' Brain" "Catha's Brilliance" "Cirel's Cultivation" "Daresso's Passion" "Dialla's Desire" "Doedre's Undoing" "Dominus' Grasp" "Dreamer's Knell" "Einhar's Beastrite" "Eonyr's Thunder" "Esh's Prowess" "Esh's Radiance" "Garukhan's Resolve" "Guatelitzi's Ablation" "Hayoxi's Fulmination" "Helbrym's Hide" "Her Declaration" "Ixchel's Torment" "Kalisa's Crescendo" "Kaom's Madness" "Khatal's Rejuvenation" "Kulemak's Dominion" "Kurgal's Leash" "Medved's Felling" "Morgana's Tempest" "Oisin's Oath" "Olroth's Conviction" "Olroth's Hubris" "Paquate's Pact" "Prototype Seventeen" "Rakiata's Flow" "Ratha's Assault" "Rigwald's Ferocity" "Romira's Requital" "Seraph's Heart" "Sione's Temper" "Styrn's Ferocity" "Styrn's Mountain" "Tacati's Ire" "Tangmazu's Thurible" "Tasalio's Rhythm" "Tawhoa's Tending" "Tecrod's Revenge" "Trickster's Shard" "Tul's Avalanche" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Constellation" "Uhtred's Exodus" "Uhtred's Omen" "Uhtred's Rite" "Uul-Netol's Embrace" "Varashta's Blessing" "Vilenta's Propulsion" "Vorana's Siege" "Vruun's Aftermath" "Vruun's Inevitability" "Xibaqua's Rending" "Xoph's Pyre" "Zarokh's Refrain" "Zarokh's Revolt" "Zerphi's Infamy"
+    PlayAlertSound 6 100
+    PlayEffect Red
+    MinimapIcon 1 Red Star
+    SetFontSize 30
+    SetTextColor 255 100 100 255
+    SetBorderColor 255 100 100 255
+    SetBackgroundColor 180 180 180 255
+
+#===============================================================================================================
+#
+#   Section - Gems - Uncut Spirit
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Level 20 - BIS
+Show
+    BaseType "Uncut Spirit Gem (Level 20)"
+    PlayAlertSound 3 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+    SetFontSize 35
+    SetTextColor 0 255 170 255
+    SetBorderColor 0 255 170 255
+    SetBackgroundColor 255 255 255 255
+
+# Level 19
+Show
+    BaseType "Uncut Spirit Gem (Level 19)"
+    PlayAlertSound 3 200
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+    SetFontSize 33
+    SetTextColor 0 255 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 255 255 255 255
+
+# Level 18
+Show
+    BaseType "Uncut Spirit Gem (Level 18)"
+    PlayAlertSound 2 150
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Triangle
+    SetFontSize 32
+    SetTextColor 80 230 150 255
+    SetBorderColor 80 230 150 255
+    SetBackgroundColor 0 35 20 255
+
+# Level 16-17
+Show
+    BaseType "Uncut Spirit Gem (Level 16)" "Uncut Spirit Gem (Level 17)"
+    PlayAlertSound 2 100
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 65 190 125 255
+    SetBorderColor 65 190 125 255
+    SetBackgroundColor 0 30 15 255
+
+# Level 13-15
+Show
+    BaseType "Uncut Spirit Gem (Level 13)" "Uncut Spirit Gem (Level 14)" "Uncut Spirit Gem (Level 15)"
+    PlayAlertSound 2 75
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 50 145 95 255
+    SetBorderColor 50 145 95 255
+    SetBackgroundColor 0 20 10 255
+
+# Level 9-12
+Show
+    BaseType "Uncut Spirit Gem (Level 9)" "Uncut Spirit Gem (Level 10)" "Uncut Spirit Gem (Level 11)" "Uncut Spirit Gem (Level 12)"
+    PlayAlertSound 2 50
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 40 125 75 255
+    SetBorderColor 40 125 75 255
+    SetBackgroundColor 0 20 10 255
+
+# Base
+Show
+    BaseType "Uncut Spirit Gem"
+    PlayAlertSound 2 50
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Raindrop
+    SetFontSize 30
+    SetTextColor 30 90 55 255
+    SetBorderColor 30 90 55 255
+    SetBackgroundColor 5 15 5 255
+
+#===============================================================================================================
+#
+#   Section - Gems - Uncut Skill
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Level 20 - BIS
+Show
+    BaseType "Uncut Skill Gem (Level 20)"
+    PlayAlertSound 3 300
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+    SetFontSize 35
+    SetTextColor 0 255 170 255
+    SetBorderColor 0 255 170 255
+    SetBackgroundColor 255 255 255 255
+
+# Level 19
+Show
+    BaseType "Uncut Skill Gem (Level 19)"
+    PlayAlertSound 3 200
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+    SetFontSize 32
+    SetTextColor 0 255 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 255 255 255 255
+
+# Level 18
+Show
+    BaseType "Uncut Skill Gem (Level 18)"
+    PlayAlertSound 2 150
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 110 190 110 255
+    SetBorderColor 110 190 110 255
+    SetBackgroundColor 15 15 15 255
+
+# Level 16-17
+Show
+    BaseType "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)"
+    PlayAlertSound 2 100
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 100 180 100 255
+    SetBorderColor 100 180 100 255
+    SetBackgroundColor 15 15 15 255
+
+# Level 13-15
+Show
+    BaseType "Uncut Skill Gem (Level 13)" "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)"
+    PlayAlertSound 2 75
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 90 160 90 255
+    SetBorderColor 90 160 90 255
+    SetBackgroundColor 15 15 15 255
+
+# Level 9-12
+Show
+    BaseType "Uncut Skill Gem (Level 9)" "Uncut Skill Gem (Level 10)" "Uncut Skill Gem (Level 11)" "Uncut Skill Gem (Level 12)"
+    PlayAlertSound 2 50
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 70 120 70 255
+    SetBorderColor 70 120 70 255
+    SetBackgroundColor 15 15 15 255
+
+# Base
+Show
+    BaseType "Uncut Skill Gem"
+    PlayAlertSound 2 50
+    PlayEffect Cyan Temp
+    MinimapIcon 2 Cyan Raindrop
+    SetFontSize 30
+    SetTextColor 60 100 60 255
+    SetBorderColor 60 100 60 255
+    SetBackgroundColor 15 15 15 255
+
+#===============================================================================================================
+#
+#   Section - Gems - Uncut Support
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Level 5 - Max
+Show
+    BaseType "Uncut Support Gem (Level 5)"
+    PlayAlertSound 3 150
+    PlayEffect Green
+    MinimapIcon 0 Green Star
+    SetFontSize 30
+    SetTextColor 0 255 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 45 45 45 255
+
+# Level 4
+Show
+    BaseType "Uncut Support Gem (Level 4)"
+    PlayAlertSound 2 100
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 20 210 210 255
+    SetBorderColor 20 210 210 255
+    SetBackgroundColor 0 20 30 255
+
+# Level 2-3
+Show
+    BaseType "Uncut Support Gem (Level 2)" "Uncut Support Gem (Level 3)"
+    PlayEffect Cyan Temp
+    PlayAlertSound 3 100
+    MinimapIcon 2 Cyan Triangle
+    SetFontSize 30
+    SetTextColor 20 170 170 255
+    SetBorderColor 20 170 170 255
+    SetBackgroundColor 0 15 25 255
+
+# Base
+Show
+    BaseType "Uncut Support Gem (Level 1)"
+    PlayEffect Cyan Temp
+    PlayAlertSound 3 100
+    MinimapIcon 2 Cyan Raindrop
+    SetFontSize 30
+    SetTextColor 10 80 80 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 0 5 10 255
+
+#===============================================================================================================
+#
+#   Section - Gems - Catch-All
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Class "Gem"
+    PlayAlertSound 2 200
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Diamond
+    SetFontSize 30
+    SetTextColor 20 240 240 255
+    SetBorderColor 20 240 240 255
+    SetBackgroundColor 0 0 0 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Flasks
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Life Flask - Quality (priority show)
+Show
+    Class "Life Flasks"
+    BaseType "Ultimate Life Flask"
+    Quality >= 1
+    PlayAlertSound 15 200
+    PlayEffect Red
+    MinimapIcon 1 Red Moon
+    SetFontSize 30
+    SetTextColor 255 80 80 255
+    SetBorderColor 255 80 80 255
+    SetBackgroundColor 65 0 0 255
+
+# Life Flask - All Ultimate
+Show
+    Class "Life Flasks"
+    Identified False
+    Rarity Magic
+    BaseType "Ultimate Life Flask"
+    PlayEffect Red Temp
+    MinimapIcon 2 Red Moon
+    SetFontSize 30
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+# Mana Flask - Quality (priority show)
+Show
+    Class "Mana Flasks"
+    BaseType "Ultimate Mana Flask"
+    Quality >= 1
+    PlayAlertSound 15 200
+    PlayEffect Blue
+    MinimapIcon 1 Blue Moon
+    SetFontSize 30
+    SetTextColor 80 120 255 255
+    SetBorderColor 80 120 255 255
+    SetBackgroundColor 0 5 65 255
+
+# Mana Flask - AreaLevel 78+ only
+Show
+    Class "Mana Flasks"
+    Identified False
+    Rarity Magic
+    BaseType "Ultimate Mana Flask"
+    AreaLevel < 78
+    PlayEffect Blue Temp
+    MinimapIcon 2 Blue Moon
+    SetFontSize 30
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Charms
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# High Quality Charms
+Show
+    Class "Charms"
+    Quality >= 10
+    AreaLevel > 65
+    PlayAlertSound 2 200
+    PlayEffect Blue
+    MinimapIcon 2 Blue Diamond
+    SetFontSize 32
+    SetTextColor 210 160 80 255
+    SetBorderColor 210 160 80 255
+    SetBackgroundColor 0 0 0 255
+
+#--------------------------------------------------------
+
+# Hide Basic Charms
+Hide
+    Class "Charms"
+    BaseType "Topaz" "Ruby" "Sapphire"
+    SetFontSize 30
+    SetTextColor 210 160 80 100
+    SetBorderColor 210 160 80 200
+    SetBackgroundColor 0 0 0 255
+
+#--------------------------------------------------------
+
+# All Remaining Charms
+Show
+    Class "Charms"
+    PlayEffect Blue Temp
+    BaseType == "Amethyst Charm" "Antidote Charm" "Dousing Charm" "Golden Charm" "Grounding Charm" "Stone Charm" "Thawing Charm" "Staunching Charm" "Silver Charm" "Cleansing Charm"
+    MinimapIcon 2 Blue Diamond
+    SetFontSize 30
+    SetTextColor 210 160 80 255
+    SetBorderColor 210 160 80 255
+    SetBackgroundColor 0 0 0 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Uniques
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Identified False
+    Rarity == Unique
+    PlayAlertSound 6 200
+    PlayEffect Brown
+    MinimapIcon 1 Brown Star
+    SetFontSize 33
+    SetTextColor 210 120 40 255
+    SetBorderColor 210 120 40 255
+    SetBackgroundColor 45 15 0 255
+
+Show
+    Identified True
+    Rarity == Unique
+    PlayAlertSound 6 100
+    PlayEffect Brown
+    MinimapIcon 1 Brown Star
+    SetFontSize 30
+    SetTextColor 210 120 40 255
+    SetBorderColor 210 120 40 255
+    SetBackgroundColor 45 15 0 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Exceptional
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# 3+ Sockets
+Show
+    Corrupted False
+    Sockets > 2
+    PlayEffect Grey Temp
+    MinimapIcon 2 Grey Square
+    SetFontSize 36
+    SetTextColor 160 160 160 255
+    SetBorderColor 160 160 160 255
+    SetBackgroundColor 25 25 25 200
+
+# 21%+ Quality
+Show
+    Corrupted False
+    Quality >= 21
+    PlayEffect Grey Temp
+    MinimapIcon 2 Grey Square
+    SetFontSize 36
+    SetTextColor 160 160 160 255
+    SetBorderColor 160 160 160 255
+    SetBackgroundColor 25 25 25 200
+
+#===============================================================================================================
+#
+#   Section - Gear - Jewels
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Time-Lost / Timeless - S Tier
+Show
+    Class "Jewels"
+    BaseType "Time-Lost" "Timeless"
+    PlayAlertSound 3 300
+    PlayEffect Green
+    MinimapIcon 0 Green Diamond
+    SetFontSize 38
+    SetTextColor 140 200 60 255
+    SetBorderColor 140 200 60 255
+    SetBackgroundColor 255 255 255 255
+
+# All Jewels
+Show
+    Class "Jewels"
+    PlayAlertSound 3 100
+    PlayEffect Green
+    MinimapIcon 1 Green Diamond
+    SetFontSize 30
+    SetTextColor 140 200 60 255
+    SetBorderColor 140 200 60 255
+    SetBackgroundColor 25 25 25 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Rares
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Always Show - Unid Rare Jewelry
+Show
+    Rarity Rare
+    Identified False
+    Class "Ring" "Amulet"
+    UnidentifiedItemTier >= 3
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow
+    SetFontSize 35
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 40 30 0 255
+
+# Always Show - Unid Rare Jewelry
+Show
+    Rarity Rare
+    Identified False
+    Class "Ring" "Amulet"
+    BaseType "Gold Ring" "Prismatic Ring" "Golden Hoop" "Breach Ring" "Refined Breach Ring" "Solar Amulet" "Stellar Amulet" "Gold Amulet" "Distorted Amulet" "Twisted Amulet" "Tenebrous Amulet" "Penumbra Amulet" "Dusk Amulet" "Gloam Amulet" "Corona Amulet" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Abyssal Signet" "Two-Stone Ring" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring"
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow
+    SetFontSize 32
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 40 30 0 255
+
+# Always Show - Unid Rare Jewelry
+Show
+    Rarity Rare
+    Identified False
+    Class "Ring" "Amulet"
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow
+    SetFontSize 30
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 40 30 0 255
+
+# Show - UnidentifiedItemTier 4,5 Weapons that often do not sell well
+Show
+    Identified False
+    Rarity Rare
+    UnidentifiedItemTier >= 1
+    Class "Maces" "Focus" "Crossbows" "Quivers" "Bows" "Quarterstaves" "Spears" "Wands" "Sceptres"
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow
+    SetFontSize 32
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+    SetBackgroundColor 0 0 0 255
+
+#--------------------------------------------------------
+
+# Hide - Tier 1,2 and non tier items
+# UnidentifiedItemTier work opposite of identified tiers in that Tier 5 is better than tier 1
+Hide
+    Rarity Rare
+    Identified False
+    UnidentifiedItemTier < 1
+    SetFontSize 30
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+
+# Hide - Low-Value Weapon Classes
+Hide
+    Identified False
+    Rarity Rare
+    Class "Maces" "Shields" "Focus" "Bucklers" "Crossbows" "Quivers" "Talismans" "Bows" "Quarterstaves" "Spears"
+    SetFontSize 30
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+
+# Hide - Pure Armour
+Hide
+    Identified False
+    Class "Body Armour" "Gloves" "Boots" "Helmets"
+    Rarity Rare
+    BaseArmour >= 1
+    BaseEvasion <= 1
+    BaseEnergyShield <= 1
+    SetFontSize 30
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+    SetBackgroundColor 0 0 0 255
+
+# Hide - Pure Armour/Energy
+Hide
+    Identified False
+    Class "Body Armour" "Gloves" "Boots" "Helmets"
+    Rarity Rare
+    BaseArmour >= 1
+    BaseEvasion <= 1
+    BaseEnergyShield >= 1
+    SetFontSize 30
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+    SetBackgroundColor 0 0 0 255
+
+# Hide - Pure Armour/Evasion
+Hide
+    Identified False
+    Class "Body Armour" "Gloves" "Boots" "Helmets"
+    Rarity Rare
+    BaseArmour >= 1
+    BaseEvasion >= 1
+    BaseEnergyShield <= 1
+    SetFontSize 30
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+    SetBackgroundColor 0 0 0 255
+
+#--------------------------------------------------------
+
+# Show - UnidentifiedItemTier 5 - Best possible drops
+Show
+    Identified False
+    Rarity Rare
+    UnidentifiedItemTier == 5
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow
+    SetFontSize 32
+    SetTextColor 255 215 0
+    SetBorderColor 255 255 0 250
+    SetBackgroundColor 0 0 0 255
+
+# Show - UnidentifiedItemTier 4 - Second best Possible drop tier
+Show
+    Identified False
+    Rarity Rare
+    UnidentifiedItemTier == 4
+    PlayEffect Yellow
+    MinimapIcon 1 Yellow Cross
+    SetFontSize 30
+    SetTextColor 255 225 95 255
+    SetBorderColor 255 225 95 255
+    SetBackgroundColor 50 35 0 255
+
+# Show - UnidentifiedItemTier 3 - third best Possible drop tier
+Show
+    Identified False
+    Rarity Rare
+    UnidentifiedItemTier == 3
+    PlayEffect Yellow Temp
+    MinimapIcon 1 Yellow Cross
+    SetFontSize 30
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 35 30 0 255
+
+# Rare Specific Ring/Amulet Regardless of Tier
+# Just a second Catch All
+Show
+    Rarity Rare
+    Identified False
+    Corrupted False
+    BaseType "Gold Ring" "Prismatic Ring" "Golden Hoop" "Breach Ring" "Refined Breach Ring" "Solar Amulet" "Stellar Amulet" "Gold Amulet" "Distorted Amulet" "Twisted Amulet" "Tenebrous Amulet" "Penumbra Amulet" "Dusk Amulet" "Gloam Amulet" "Corona Amulet" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Abyssal Signet" "Two-Stone Ring" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring"
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow
+    SetFontSize 30
+    SetTextColor 255 215 0 255
+    SetBorderColor 255 215 0 255
+    SetBackgroundColor 40 30 0 255
+
+# Unid Catch-All
+Show
+    Identified False
+    Rarity Rare
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow Temp
+    SetFontSize 30
+    SetTextColor 200 160 50 220
+    SetBorderColor 200 160 50 150
+    SetBackgroundColor 30 20 0 200
+
+# Identified Catch-All
+Show
+    Identified True
+    Rarity Rare
+    MinimapIcon 1 Yellow Cross
+    PlayEffect Yellow Temp
+    SetFontSize 30
+    SetTextColor 200 160 50 150
+    SetBorderColor 200 160 50 150
+    SetBackgroundColor 30 20 0 150
+
+#===============================================================================================================
+#
+#   Section - Gear - Crafting Bases
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Unidentified Magic Weapons - iLvl 80+
+#Show
+#    Rarity Magic
+#    Corrupted False
+#    Identified False
+#    Class "Quarterstave"
+#    ItemLevel >= 80
+#    UnidentifiedItemTier >= 3
+#    MinimapIcon 2 Blue Square
+#    SetFontSize 30
+#    SetTextColor 120 120 210 255
+#    SetBorderColor 120 120 210 255
+#    SetBackgroundColor 25 25 50 255
+
+# Unidentified Magic
+# Pure Armour Gear
+Show
+    Rarity Magic
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    AreaLevel <= 15
+    BaseArmour >= 1
+    BaseEvasion <= 1
+    BaseEnergyShield <= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 30
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
+
+# Unidentified Magic
+# Pure Armour/Evasion Gear
+Show
+    Rarity Magic
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    AreaLevel <= 15
+    BaseArmour >= 1
+    BaseEvasion >= 1
+    BaseEnergyShield <= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 30
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
+
+# Unidentified Magic
+# Pure Armour/ES Gear
+Show
+    Rarity Magic
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    AreaLevel <= 15
+    BaseArmour >= 1
+    BaseEvasion <= 1
+    BaseEnergyShield >= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 30
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Bases Normal & Magic Jewelry
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Hide Certian Magic Items
+Hide
+	Corrupted False
+    Rarity Magic
+    BaseType == "Emerald Ring" "Unset" "Iron Ring" "Crimson Amulet" "Bloodstone Amulet"
+    SetFontSize 30
+    SetTextColor 200 200 240 255
+    SetBorderColor 200 200 240 180
+    SetBackgroundColor 0 4 40 255
+
+#--------------------------------------------------------
+
+# Magic Specific Ring/Amulet Regardless of Tier
+Show
+    Rarity Magic
+    Identified False
+    Corrupted False
+    BaseType "Gold Ring" "Prismatic Ring" "Golden Hoop" "Breach Ring" "Refined Breach Ring" "Solar Amulet" "Stellar Amulet" "Gold Amulet" "Distorted Amulet" "Twisted Amulet" "Tenebrous Amulet" "Penumbra Amulet" "Dusk Amulet" "Gloam Amulet" "Corona Amulet" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Abyssal Signet" "Two-Stone Ring" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring"
+    PlayEffect Blue Temp
+    MinimapIcon 2 Blue Cross
+    SetFontSize 35
+    SetTextColor 120 120 210 255
+    SetBorderColor 120 120 210 255
+    SetBackgroundColor 10 5 40 255
+
+# Rare Ring/Amulet/Belt - Magic Bases
+Show
+    Rarity Magic
+    Identified False
+    Corrupted False
+    UnidentifiedItemTier >= 1
+    Class "Ring" "Amulet" "Belt" 
+    PlayEffect Blue Temp
+    MinimapIcon 2 Blue Cross
+    SetFontSize 32
+    SetTextColor 120 120 210 255
+    SetBorderColor 120 120 210 255
+    SetBackgroundColor 10 5 40 255
+
+# Magic Staves/Wands - Magic Bases
+Show
+    Rarity Magic
+    Identified False
+    Corrupted False
+    UnidentifiedItemTier >= 1
+    Class "Staves" "Wands" "Sceptres
+    PlayEffect Blue Temp
+    MinimapIcon 2 Blue Cross
+    SetFontSize 32
+    SetTextColor 120 120 210 255
+    SetBorderColor 120 120 210 255
+    SetBackgroundColor 10 5 40 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Magic T5 Base For Selling Armor/Weapons
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Selling Magic Bases - iLvl 80+
+Show
+    Rarity Magic
+    Corrupted False
+    Identified False
+    UnidentifiedItemTier >= 4
+    ItemLevel >= 80
+    MinimapIcon 2 Blue Diamond
+    SetFontSize 30
+    SetTextColor 160 160 255 255
+    SetBorderColor 160 160 255 250
+    SetBackgroundColor 0 0 0 150
+
+#===============================================================================================================
+#
+#   Section - Gear - Normal Base Chancing and Crafting
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Hide Certian Normal Base Items
+Hide
+	Corrupted False
+    Rarity Normal
+    BaseType == "Emerald Ring" "Unset Ring" "Bloodstone Amulet"
+    SetFontSize 30
+    SetTextColor 200 200 240 255
+    SetBorderColor 200 200 240 180
+    SetBackgroundColor 0 4 40 255
+
+#--------------------------------------------------------
+
+# Unidentified Normal
+# Pure Armour Gear
+Show
+    Rarity Normal
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    AreaLevel <= 15
+    BaseArmour >= 1
+    BaseEvasion <= 1
+    BaseEnergyShield <= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 30
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
+
+# Unidentified Normal
+# Pure Armour/Evasion Gear
+Show
+    Rarity Normal
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    AreaLevel <= 15
+    BaseArmour >= 1
+    BaseEvasion >= 1
+    BaseEnergyShield <= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 30
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
+
+# Unidentified Normal
+# Pure Armour/ES Gear
+Show
+    Rarity Normal
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    AreaLevel <= 15
+    BaseArmour >= 1
+    BaseEvasion <= 1
+    BaseEnergyShield >= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 30
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
+
+# Normal Core Chancing Belts
+Show
+	Corrupted False
+    Rarity Normal
+    BaseType "Heavy Belt" "Utility Belt"
+    MinimapIcon 2 White Diamond
+    SetFontSize 34
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 0 0 0 255
+
+# Normal Belt Bases
+Show
+	Corrupted False
+    Rarity Normal
+    Class "Belt" "Ring" "Amulet"
+    MinimapIcon 2 White Diamond
+    SetFontSize 32
+    SetTextColor 200 200 240 255
+    SetBorderColor 200 200 240 180
+    SetBackgroundColor 0 5 40 255
+
+#===============================================================================================================
+#
+#   Section - Gear - Normal Base For Selling
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Known Selling Bases  - S Tier
+Show
+    Rarity Normal
+    Corrupted False
+    BaseType == "Ancestral Tiara" "Gold Amulet" "Gold Ring" "Obliterator Bow" "Prismatic Ring" "Sekhema Sandals" "Sinister Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Solar Amulet" "Vile Robe" "Warmonger Bow" "Amber Amulet" "Amethyst Ring" "Bolting Quarterstaff" "Corsair Coat" "Daggerfoot Shoes" "Dragonscale Boots" "Drakeskin Boots" "Dreaming Quarterstaff" "Flying Spear" "Grand Bracers" "Grinning Mask" "Lapis Amulet" "Luxurious Slippers" "Opulent Gloves" "Plate Belt" "Quickslip Shoes" "Ruby Ring" "Sacred Focus" "Sandsworn Sandals" "Sapphire Ring" "Secured Wraps" "Siege Crossbow" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Stellar Amulet" "Striking Quarterstaff" "Tasalian Focus" "Tawhoan Tower Shield" "Topaz Ring" "Unset Ring" "Vaal Gloves"
+    PlayAlertSound 3 100
+    PlayEffect White
+    MinimapIcon 1 White Diamond
+    SetFontSize 33
+    SetTextColor 200 200 255 255
+    SetBorderColor 200 200 255 250
+    SetBackgroundColor 0 0 0 150
+
+# Known Selling Bases - A Tier
+Show
+    Rarity Normal
+    Corrupted False
+	BaseType == "Ancestral Tiara" "Gold Amulet" "Gold Ring" "Prismatic Ring" "Solar Amulet"
+    PlayAlertSound 3 100
+    PlayEffect White
+    MinimapIcon 1 White Diamond
+    SetFontSize 30
+    SetTextColor 200 200 255 255
+    SetBorderColor 200 200 255 250
+    SetBackgroundColor 0 0 0 150
+
+#--------------------------------------------------------
+
+# Hide Class Trash
+Hide
+    Rarity Normal
+    Class "Shield" "Bucklers" "Talismans" "Mace" "Crossbow" "Bows" "Foci" "Quivers" "Spears" "Sceptres" "Staves" "Wands" "Quarterstaff" "Body Armour" "Helmets" "Gloves" "Boots"
+    SetFontSize 30
+    SetTextColor 255 255 255
+    SetBorderColor 255 255 255 250
+    SetBackgroundColor 0 0 0 250
+
+#===============================================================================================================
+#
+#   Section - Gear - Show Exaotic Bases Jewellery
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Rarity Normal
+    BaseType "Gold Ring" "Prismatic Ring" "Golden Hoop" "Breach Ring" "Refined Breach Ring" "Solar Amulet" "Stellar Amulet" "Gold Amulet" "Distorted Amulet" "Twisted Amulet" "Tenebrous Amulet" "Penumbra Amulet" "Dusk Amulet" "Gloam Amulet" "Corona Amulet" "Lament Amulet" "Portent Amulet" "Absent Amulet" "Abyssal Signet" "Two-Stone Ring" "Biostatic Ring" "Vitalic Ring" "Mnemonic Ring" "Kinetic Ring" "Oneiric Ring" "Grasping Ring" "Ring" "Dusk Ring" "Gloam Ring" "Penumbra Ring" "Tenebrous Ring"
+    SetFontSize 30
+    PlayAlertSound 3 100
+    PlayEffect White
+    MinimapIcon 1 White Diamond
+    SetFontSize 32
+    SetTextColor 200 200 255 255
+    SetBorderColor 200 200 255 250
+    SetBackgroundColor 0 0 0 150
+
+#===============================================================================================================
+#
+#   Section - Gear - Salvage
+#
+#---------------------------------------------------------------------------------------------------------------
+
+# Socketed Salvage
+Show
+    Sockets > 0
+    Class "Helmets" "Boots" "Gloves" "Staves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
+    Rarity Normal Magic
+    SetFontSize 30
+    SetTextColor 110 110 110 255
+    SetBorderColor 110 110 110 255
+    SetBackgroundColor 25 25 25 200
+
+# Quality Salvage
+Show
+    Quality >= 1
+    Class "Helmets" "Boots" "Gloves" "Staves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
+    Rarity Normal Magic
+    SetFontSize 30
+    SetTextColor 110 110 110 255
+    SetBorderColor 110 110 110 255
+    SetBackgroundColor 25 25 25 200
+
+#===============================================================================================================
+#
+#   Section - Identified Items
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Identified True
+    SetFontSize 30
+    SetTextColor 30 30 30 220
+    SetBorderColor 80 80 80 180
+    SetBackgroundColor 160 160 160 200
+
+#===============================================================================================================
+#
+#   Section - Global Hide
+#
+#---------------------------------------------------------------------------------------------------------------
+
+Show
+    Rarity Magic
+    SetFontSize 30
+    SetTextColor 135 135 255 200
+    SetBorderColor 135 135 255 200

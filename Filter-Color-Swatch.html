@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soilsiu Filter — Color Reference</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#060608;color:#8a9aaa;font-family:'Rajdhani',sans-serif;padding:14px 12px;}
+h1{font-size:1.3rem;font-weight:700;color:#00ff00;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px;text-shadow:0 0 12px #00ff0033;}
+.top-sub{font-size:.65rem;color:#2a3a2a;margin-bottom:16px;letter-spacing:.05em;}
+.nav{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:20px;padding:8px;background:#08080c;border:1px solid #10101a;border-radius:3px;}
+.nav-group{display:flex;flex-wrap:wrap;gap:4px;width:100%;padding-bottom:5px;border-bottom:1px solid #0e0e16;margin-bottom:5px;}
+.nav-group:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0;}
+.nav-label{font-size:.55rem;color:#2a3a2a;width:100%;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px;}
+.nav a{font-size:.65rem;font-weight:600;padding:2px 6px;border-radius:2px;border:1px solid #1a1a2a;color:#4a6a6a;text-decoration:none;letter-spacing:.06em;text-transform:uppercase;transition:all .1s;}
+.nav a:hover{border-color:#3a6a6a;color:#7aaaaa;background:#080e0e;}
+.group-hdr{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:3px 10px;margin:18px 0 5px;color:#3a4a5a;background:#07070a;border-bottom:1px solid #0e0e16;}
+.sec{margin-bottom:10px;}
+.sec-hdr{font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;margin-bottom:6px;border-left:4px solid;background:#09090d;display:flex;align-items:baseline;gap:8px;scroll-margin-top:8px;}
+.sec-num{font-size:.6rem;opacity:.4;font-weight:400;min-width:18px;}
+.sub-lbl{font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;margin:6px 0 4px;border-left:2px solid #1a2a2a;color:#3a5a5a;background:#07070a;}
+.swatch-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:4px;}
+.swatch{display:flex;align-items:center;gap:6px;background:#08080c;border:1px solid #0f0f18;border-radius:3px;padding:5px 9px 5px 5px;}
+.swatch-box{width:22px;height:22px;border-radius:2px;border-width:2px;border-style:solid;flex-shrink:0;}
+.swatch-label{font-size:.66rem;font-weight:600;letter-spacing:.03em;white-space:pre-line;line-height:1.15;}
+</style>
+</head>
+<body>
+<h1>Soilsiu Filter // Color Reference</h1>
+<p class="top-sub">v0.8.0 Return of the Ancients · sections, rule labels, and colors only</p>
+
+<nav class="nav">
+  <div class="nav-group">
+    <div class="nav-label">Top</div>
+    <a href="#s1">1 Overrides</a><a href="#s2">2 Quest Items</a><a href="#s3">3 Keys &amp; Trials</a><a href="#s4">4 Gold</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-label">Currency</div>
+    <a href="#s5">5 S-Tier</a><a href="#s6">6 A-Tier</a><a href="#s7">7 B-Tier</a><a href="#s8">8 C-Tier</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-label">Endgame Catch-All</div>
+    <a href="#s9">9 Activities</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-label">Mapping</div>
+    <a href="#s10">10 Waystones</a><a href="#s11">11 Fragments</a><a href="#s12">12 Relics</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-label">Gems</div>
+    <a href="#s13">13 Lineage</a><a href="#s14">14 Spirit</a><a href="#s15">15 Skill</a><a href="#s16">16 Support</a><a href="#s17">17 Catch-All</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-label">Gear</div>
+    <a href="#s18">18 Flasks</a><a href="#s19">19 Charms</a><a href="#s20">20 Uniques</a><a href="#s21">21 Exceptional</a><a href="#s22">22 Jewels</a><a href="#s23">23 Rares</a><a href="#s24">24 Jewelry</a><a href="#s25">25 Crafting Bases</a><a href="#s26">26 Selling Magic Bases</a><a href="#s27">27 Normal Bases</a><a href="#s28">28 Exotic Jewellery</a><a href="#s29">29 Salvage</a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-label">Bottom</div>
+    <a href="#s30">30 Identified</a><a href="#s31">31 Global Hide</a>
+  </div>
+</nav>
+
+<div id="app"></div>
+<script>
+function sw(t){
+  const [tr,tg,tb_]=t.text,[br,bg_,bb]=t.bg;
+  const el=document.createElement('div');el.className='swatch';
+  const box=document.createElement('div');box.className='swatch-box';
+  box.style.background=`rgb(${br},${bg_},${bb})`;
+  box.style.borderColor=`rgb(${tr},${tg},${tb_})`;
+  const lbl=document.createElement('div');lbl.className='swatch-label';
+  lbl.style.color=`rgb(${tr},${tg},${tb_})`;
+  lbl.textContent=t.label;
+  el.append(box,lbl);return el;
+}
+function sec(s,app){
+  const wrap=document.createElement('div');wrap.className='sec';
+  const hdr=document.createElement('div');hdr.className='sec-hdr';hdr.id=`s${s.num}`;
+  hdr.style.borderColor=s.accent;hdr.style.color=s.accent;
+  hdr.innerHTML=`<span class="sec-num">${s.num}</span><span>${s.label}</span>`;
+  wrap.appendChild(hdr);
+  let row=document.createElement('div');row.className='swatch-row';wrap.appendChild(row);
+  s.items.forEach(t=>{
+    if(t.sublabel){const sl=document.createElement('div');sl.className='sub-lbl';sl.textContent=t.sublabel;wrap.appendChild(sl);row=document.createElement('div');row.className='swatch-row';wrap.appendChild(row);return;}
+    row.appendChild(sw(t));
+  });
+  app.appendChild(wrap);
+}
+
+const SECTIONS=[
+
+// TOP
+{num:1,label:'Overrides',accent:'#00ffaa',items:[
+  {label:'BiS Magic\nT3+',text:[0,255,170],bg:[0,0,0]},
+  {label:'BiS Normal',text:[0,255,170],bg:[0,0,0]},
+  {label:'New Bases\n(Staff)',text:[0,255,170],bg:[0,0,0]},
+  {label:'New Bases\n(Gloves/Belt)',text:[0,255,170],bg:[0,0,0]},
+]},
+
+{num:2,label:'Quest Items',accent:'#aaaaaa',items:[
+  {label:'Quest',text:[200,200,200],bg:[0,0,0]},
+]},
+
+{num:3,label:'Keys & Trials',accent:'#c84bff',items:[
+  {label:'Pinnacle\nKeys',text:[0,255,0],bg:[0,30,0]},
+  {label:'Vault\nKeys',text:[255,0,0],bg:[255,255,255]},
+  {label:'Logbook',text:[255,150,50],bg:[45,15,0]},
+  {label:'Trial\nAccess',text:[220,192,255],bg:[28,14,48]},
+]},
+
+{num:4,label:'Gold',accent:'#c8af00',items:[
+  {label:'5000+',text:[200,175,0],bg:[1,1,1]},
+  {label:'2500+',text:[200,175,0],bg:[1,1,1]},
+  {label:'1000+',text:[200,175,0],bg:[1,1,1]},
+  {label:'500+',text:[200,175,0],bg:[1,1,1]},
+  {label:'All Gold',text:[200,175,0],bg:[1,1,1]},
+]},
+
+// CURRENCY
+{num:5,label:'Currency — S Tier',accent:'#00ff00',items:[
+  {label:'Mirror\nTier',text:[0,255,180],bg:[0,0,0]},
+  {label:'S-Tier',text:[0,255,0],bg:[100,100,100]},
+]},
+
+{num:6,label:'Currency — A Tier',accent:'#00e000',items:[
+  {label:'A-Tier',text:[0,225,0],bg:[0,50,0]},
+]},
+
+{num:7,label:'Currency — B Tier',accent:'#00c800',items:[
+  {label:'B-Tier',text:[0,200,0],bg:[10,40,0]},
+]},
+
+{num:8,label:'Currency — C Tier',accent:'#96b400',items:[
+  {label:'Useful',text:[150,210,0],bg:[55,76,25]},
+  {label:'Scrap',text:[160,190,60],bg:[40,68,15]},
+  {label:'Shards',text:[150,170,60],bg:[35,28,5]},
+  {label:'Scroll of\nWisdom',text:[190,170,120],bg:[1,1,1]},
+]},
+
+// ENDGAME CATCH-ALL
+{num:9,label:'Endgame Activities Catch-All',accent:'#a050d0',items:[
+  {label:'High-Value\nNamed',text:[0,0,0],bg:[220,0,255]},
+  {label:'Aldur\'s Saga /\nFlux Family',text:[0,255,200],bg:[0,0,0]},
+  {label:'Augments',text:[0,255,200],bg:[0,0,0]},
+  {label:'Omens\nCatch-All',text:[180,80,200],bg:[0,0,0]},
+  {label:'Abyss\nCatch-All',text:[180,80,200],bg:[0,0,0]},
+  {label:'Catalyst/Liquid/\nOre/Idol family',text:[150,65,65],bg:[0,0,0]},
+  {label:'Splinters/\nVerisium',text:[255,255,255],bg:[255,0,255]},
+  {label:'Stackable\nSafety Net',text:[210,185,140],bg:[0,0,0]},
+  {label:'Currency\nClass',text:[220,190,175],bg:[0,0,0]},
+  {label:'Incubators',text:[220,190,175],bg:[0,0,0]},
+]},
+
+// MAPPING
+{num:10,label:'Mapping — Waystones',accent:'#00cc44',items:[
+  {label:'T15+',text:[0,255,0],bg:[0,40,0]},
+  {label:'T10+',text:[50,200,70],bg:[10,35,5]},
+  {label:'T6+',text:[40,155,55],bg:[7,26,4]},
+  {label:'T1+',text:[55,120,55],bg:[5,16,4]},
+  {label:'Catch-All',text:[40,90,40],bg:[3,10,3]},
+]},
+
+{num:11,label:'Mapping — Fragments & Tablets',accent:'#00bb44',items:[
+  {label:'Reliquary\nKeys',text:[0,225,0],bg:[255,255,255]},
+  {label:'Map\nFragments',text:[0,200,0],bg:[200,200,200]},
+  {label:'Tablet',text:[0,0,0],bg:[100,255,100]},
+  {label:'Fragment\n(Class)',text:[0,200,0],bg:[200,200,200]},
+]},
+
+{num:12,label:'Mapping — Relics',accent:'#6a6a8a',items:[
+  {label:'Relics',text:[160,160,200],bg:[15,15,25]},
+]},
+
+// GEMS
+{num:13,label:'Gems — Lineage',accent:'#ff6464',items:[
+  {sublabel:'S/A/B/C Tiers'},
+  {label:'S-Tier',text:[255,0,0],bg:[0,0,0]},
+  {label:'A-Tier',text:[255,50,50],bg:[100,100,100]},
+  {label:'B-Tier',text:[255,70,70],bg:[140,140,140]},
+  {label:'C-Tier',text:[255,90,90],bg:[160,160,160]},
+  {sublabel:'Catch-All'},
+  {label:'Lineage\nCatch-All',text:[255,100,100],bg:[180,180,180]},
+]},
+
+{num:14,label:'Gems — Uncut Spirit',accent:'#50e090',items:[
+  {label:'Lvl 20\nBIS',text:[0,255,170],bg:[255,255,255]},
+  {label:'Lvl 19',text:[0,255,0],bg:[255,255,255]},
+  {label:'Lvl 18',text:[80,230,150],bg:[0,35,18]},
+  {label:'Lvl 16-17',text:[65,190,125],bg:[0,28,14]},
+  {label:'Lvl 13-15',text:[50,145,95],bg:[0,20,10]},
+  {label:'Lvl 9-12',text:[40,125,75],bg:[0,20,10]},
+  {label:'Base',text:[30,90,55],bg:[5,15,5]},
+]},
+
+{num:15,label:'Gems — Uncut Skill',accent:'#6ec86e',items:[
+  {label:'Lvl 20\nBIS',text:[0,255,170],bg:[255,255,255]},
+  {label:'Lvl 19',text:[0,255,0],bg:[255,255,255]},
+  {label:'Lvl 18',text:[110,190,110],bg:[15,15,15]},
+  {label:'Lvl 16-17',text:[100,180,100],bg:[15,15,15]},
+  {label:'Lvl 13-15',text:[90,160,90],bg:[15,15,15]},
+  {label:'Lvl 9-12',text:[70,120,70],bg:[15,15,15]},
+  {label:'Base',text:[60,100,60],bg:[15,15,15]},
+]},
+
+{num:16,label:'Gems — Uncut Support',accent:'#20c8c8',items:[
+  {label:'Lvl 5\nMax',text:[0,255,0],bg:[45,45,45]},
+  {label:'Lvl 4',text:[20,210,210],bg:[0,18,32]},
+  {label:'Lvl 2-3',text:[18,170,170],bg:[0,14,26]},
+  {label:'Base',text:[10,80,82],bg:[0,6,10]},
+]},
+
+{num:17,label:'Gems — Catch-All',accent:'#14f0f0',items:[
+  {label:'Gem\nCatch-All',text:[20,240,240],bg:[1,1,1]},
+]},
+
+// GEAR
+{num:18,label:'Gear — Flasks',accent:'#c83232',items:[
+  {label:'Life Flask\nQuality',text:[255,80,80],bg:[65,0,0]},
+  {label:'Life Flask\nAll Ultimate',text:[200,50,50],bg:[45,0,0]},
+  {label:'Mana Flask\nQuality',text:[80,120,255],bg:[0,4,65]},
+  {label:'Mana Flask\nAreaLevel<78',text:[50,100,200],bg:[0,4,50]},
+]},
+
+{num:19,label:'Gear — Charms',accent:'#d2a050',items:[
+  {label:'High\nCharms',text:[210,160,80],bg:[0,0,0]},
+  {label:'Hide Gem\nCharms',text:[210,160,80],bg:[0,0,0]},
+  {label:'All\nCharms',text:[210,160,80],bg:[0,0,0]},
+]},
+
+{num:20,label:'Gear — Uniques',accent:'#c87832',items:[
+  {label:'All\nUniques',text:[210,120,40],bg:[45,15,0]},
+]},
+
+{num:21,label:'Gear — Exceptional',accent:'#a0a0a0',items:[
+  {label:'3+ Socket',text:[160,160,160],bg:[25,25,25]},
+  {label:'21%+\nQuality',text:[160,160,160],bg:[25,25,25]},
+]},
+
+{num:22,label:'Gear — Jewels',accent:'#8cc83c',items:[
+  {label:'Time-Lost\nTimeless',text:[140,200,60],bg:[255,255,255]},
+  {label:'All\nJewels',text:[140,200,60],bg:[25,25,25]},
+]},
+
+{num:23,label:'Gear — Rares',accent:'#ffd700',items:[
+  {sublabel:'Always Show'},
+  {label:'Rare Jewelry\nT2+',text:[255,215,0],bg:[42,30,0]},
+  {label:'Rare Jewelry\nNamed',text:[255,215,0],bg:[42,30,0]},
+  {label:'Rare Jewelry\nAll',text:[255,215,0],bg:[42,30,0]},
+  {label:'Tier 4-5\nWeapons',text:[255,215,0],bg:[1,1,1]},
+  {sublabel:'Hide Rules'},
+  {label:'Hide Low\nTier',text:[255,215,0],bg:[1,1,1]},
+  {label:'Hide Weapon\nClass',text:[255,215,0],bg:[1,1,1]},
+  {label:'Hide Pure\nArmour',text:[255,215,0],bg:[1,1,1]},
+  {label:'Hide\nArmour/ES',text:[255,215,0],bg:[1,1,1]},
+  {label:'Hide\nArmour/Eva',text:[255,215,0],bg:[1,1,1]},
+  {sublabel:'Show by Tier'},
+  {label:'Tier 5',text:[255,215,0],bg:[1,1,1]},
+  {label:'Tier 4',text:[255,224,96],bg:[48,36,0]},
+  {label:'Tier 3',text:[255,215,0],bg:[36,28,0]},
+  {label:'Named\nRing/Amulet',text:[255,215,0],bg:[42,30,0]},
+  {sublabel:'Catch-Alls'},
+  {label:'Unid\nCatch-All',text:[200,160,48],bg:[28,18,0]},
+  {label:'ID\'d\nCatch-All',text:[200,160,48],bg:[28,18,0]},
+]},
+
+{num:24,label:'Gear — Jewelry',accent:'#7878c8',items:[
+  {label:'Named\nMagic',text:[120,120,210],bg:[8,6,40]},
+  {label:'Magic\nT5 82+',text:[120,120,210],bg:[8,6,40]},
+  {label:'Magic\nStaves/Wands',text:[120,120,210],bg:[8,6,40]},
+  {label:'Hide Magic\nQuarterstaff',text:[120,120,210],bg:[8,6,40]},
+  {label:'Normal\nChance Belts',text:[255,255,255],bg:[0,0,0]},
+  {label:'Normal\n82+',text:[200,200,240],bg:[0,4,40]},
+  {label:'Normal B-Tier\nAmulet/Ring',text:[200,200,240],bg:[0,4,40]},
+  {label:'Normal\nBelt Always',text:[200,200,240],bg:[0,4,40]},
+]},
+
+{num:25,label:'Gear — Crafting Bases',accent:'#7878c8',items:[
+  {label:'Magic\nQuarterstave',text:[120,120,210],bg:[25,25,50]},
+  {label:'Magic Armour\nES/Eva',text:[100,100,175],bg:[25,25,50]},
+  {label:'Magic Gloves\nNo Armour',text:[100,100,175],bg:[25,25,50]},
+]},
+
+{num:26,label:'Gear — Selling Magic Bases',accent:'#a0a0ff',items:[
+  {label:'Magic\nSelling',text:[160,160,255],bg:[1,1,1]},
+]},
+
+{num:27,label:'Gear — Normal Bases For Selling',accent:'#c0c0e0',items:[
+  {label:'S-Tier\nNormal 82+',text:[200,200,255],bg:[1,1,1]},
+  {label:'A-Tier\nNormal 79+',text:[200,200,255],bg:[1,1,1]},
+  {label:'Hide Class\nTrash',text:[255,255,255],bg:[1,1,1]},
+]},
+
+{num:28,label:'Gear — Exotic Bases Jewellery',accent:'#c8c8ff',items:[
+  {label:'Exotic\nJewellery',text:[200,200,255],bg:[1,1,1]},
+]},
+
+{num:29,label:'Gear — Salvage',accent:'#6e6e6e',items:[
+  {label:'Socketed\nSalvage',text:[110,110,110],bg:[25,25,25]},
+  {label:'Quality\nSalvage',text:[110,110,110],bg:[25,25,25]},
+]},
+
+// BOTTOM
+{num:30,label:'Identified Items',accent:'#909090',items:[
+  {label:'ID\'d\nCatch-All',text:[30,30,30],bg:[160,160,160]},
+]},
+
+{num:31,label:'Global Hide',accent:'#2a2a3a',items:[
+  {label:'Hide\nMagic',text:[136,136,255],bg:[0,0,0]},
+  {label:'Hide\nAll',text:[40,40,55],bg:[0,0,0]},
+]},
+
+];
+
+const GROUPS=[
+  {label:'TOP',before:1},
+  {label:'CURRENCY',before:5},
+  {label:'ENDGAME CATCH-ALL',before:9},
+  {label:'MAPPING',before:10},
+  {label:'GEMS',before:13},
+  {label:'GEAR',before:18},
+  {label:'BOTTOM',before:30},
+];
+
+const app=document.getElementById('app');
+let gi=0;
+SECTIONS.forEach(s=>{
+  if(gi<GROUPS.length&&GROUPS[gi].before===s.num){
+    const g=document.createElement('div');g.className='group-hdr';g.textContent=GROUPS[gi].label;app.appendChild(g);gi++;
+  }
+  sec(s,app);
+});
+</script>
+</body>
+</html>
