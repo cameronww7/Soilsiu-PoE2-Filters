@@ -1282,7 +1282,7 @@ Show
 Hide
 	Corrupted False
     Rarity Magic
-    BaseType == "Emerald Ring" "Unset" "Iron Ring" "Crimson Amulet" "Bloodstone Amulet"
+    BaseType == "Emerald Ring" "Unset Ring" "Iron Ring" "Crimson Amulet" "Bloodstone Amulet"
     SetFontSize 15
     SetTextColor 200 200 240 255
     SetBorderColor 200 200 240 180
@@ -1360,7 +1360,7 @@ Show
 Hide
 	Corrupted False
     Rarity Normal
-    BaseType == "Emerald Ring" "Unset Ring" "Bloodstone Amulet"
+    BaseType "Emerald Ring" "Unset Ring" "Bloodstone Amulet"
     SetFontSize 15
     SetTextColor 200 200 240 255
     SetBorderColor 200 200 240 180
