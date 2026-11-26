@@ -254,24 +254,35 @@ Show
 # Useful
 Show
     Class "Stackable Currency"
-    BaseType "Orb of Alchemy" "Regal Orb" "Orb of Chance" "Exotic Coinage" "Artificer's Orb" "Greater Orb of Transmutation" "Greater Orb of Augmentation" "Lesser Jeweller's Orb"
+    BaseType "Orb of Alchemy" "Regal Orb" "Orb of Chance" "Exotic Coinage" "Greater Orb of Transmutation" "Greater Orb of Augmentation"
     PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Raindrop
-    SetFontSize 16
-    SetTextColor 150 210 0 255
-    SetBorderColor 150 210 0 255
-    SetBackgroundColor 55 75 25 225
+    SetFontSize 18
+    SetTextColor 160 240 60 255
+    SetBorderColor 160 240 60 255
+    SetBackgroundColor 70 50 45 255
 
 # Scrap
 Show
     Class "Stackable Currency"
-    BaseType "Armourer's Scrap" "Blacksmith's Whetstone" "Arcanist's Etcher" "Orb of Transmutation" "Orb of Augmentation" 
+    BaseType "Armourer's Scrap" "Blacksmith's Whetstone" "Arcanist's Etcher" "Artificer's Orb"
     PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Raindrop
-    SetFontSize 15
-    SetTextColor 160 190 60 255
-    SetBorderColor 160 190 60 255
-    SetBackgroundColor 40 70 15 225
+    SetFontSize 17
+    SetTextColor 160 200 60 240
+    SetBorderColor 160 200 60 240
+    SetBackgroundColor 100 100 100 180
+
+# Scrap
+Show
+    Class "Stackable Currency"
+    BaseType "Orb of Transmutation" "Orb of Augmentation" "Lesser Jeweller's Orb"
+    PlayEffect Yellow Temp
+    MinimapIcon 2 Yellow Raindrop
+    SetFontSize 16
+    SetTextColor 160 170 60 240
+    SetBorderColor 160 170 60 240
+    SetBackgroundColor 40 70 15 255
 
 # Shard
 Show
@@ -279,16 +290,16 @@ Show
     BaseType "Shard"
     PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Raindrop
-    SetFontSize 15
-    SetTextColor 150 170 60 235
-    SetBorderColor 150 170 60 235
-    SetBackgroundColor 35 30 5 200
+    SetFontSize 16
+    SetTextColor 140 170 40 240
+    SetBorderColor 140 170 40 240
+    SetBackgroundColor 30 30 10 255
 
 # Wisdom
 Show
     Class "Stackable Currency"
     BaseType "Scroll of Wisdom"
-    SetFontSize 13
+    SetFontSize 14
     SetTextColor 190 170 120 200
     SetBorderColor 190 170 120 200
     SetBackgroundColor 0 0 0 200
@@ -321,6 +332,7 @@ Show
 
 Show
     Class "Augment"
+    BaseType "Rune"
     PlayAlertSound 3 100
     PlayEffect Cyan
     MinimapIcon 0 Cyan Star
@@ -328,6 +340,16 @@ Show
     SetTextColor 0 255 200 255
     SetBorderColor 0 255 200 255
     SetBackgroundColor 0 0 0 255
+
+Show
+    Class "Augment"
+    PlayAlertSound 3 100
+    PlayEffect Cyan
+    MinimapIcon 0 Cyan Star
+    SetFontSize 17
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 0 255 200 200
 
 # Omens Catch-All
 Show
@@ -369,9 +391,9 @@ Show
     PlayEffect Purple Temp
     MinimapIcon 2 Purple Moon
     SetFontSize 17
-    SetTextColor 150 65 65 255
-    SetBorderColor 0 0 0 200
-    SetBackgroundColor 0 0 0 255
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 150 65 65 255
 
 Show
     Class "Incubators"
@@ -742,8 +764,8 @@ Show
     PlayEffect Cyan Temp
     MinimapIcon 2 Cyan Triangle
     SetFontSize 14
-    SetTextColor 70 120 70 255
-    SetBorderColor 70 120 70 255
+    SetTextColor 90 160 90 255
+    SetBorderColor 90 160 90 255
     SetBackgroundColor 15 15 15 255
 
 # Base
@@ -753,8 +775,8 @@ Show
     PlayEffect Cyan Temp
     MinimapIcon 2 Cyan Raindrop
     SetFontSize 13
-    SetTextColor 60 100 60 255
-    SetBorderColor 60 100 60 255
+    SetTextColor 90 160 90 255
+    SetBorderColor 90 160 90 255
     SetBackgroundColor 15 15 15 255
 
 #===============================================================================================================
@@ -803,9 +825,10 @@ Show
     PlayAlertSound 3 100
     MinimapIcon 2 Cyan Raindrop
     SetFontSize 13
-    SetTextColor 10 80 80 255
-    SetBorderColor 0 0 0 255
+    SetTextColor 25 120 120 255
+    SetBorderColor 25 120 120 255
     SetBackgroundColor 0 5 10 255
+
 
 #===============================================================================================================
 #
@@ -918,7 +941,6 @@ Hide
 Show
     Class "Charms"
     PlayEffect Blue Temp
-    BaseType == "Amethyst Charm" "Antidote Charm" "Dousing Charm" "Golden Charm" "Grounding Charm" "Stone Charm" "Thawing Charm" "Staunching Charm" "Silver Charm" "Cleansing Charm"
     MinimapIcon 2 Blue Diamond
     SetFontSize 15
     SetTextColor 210 160 80 255
@@ -1020,7 +1042,7 @@ Show
 Show
     Rarity Rare
     Identified False
-    Class "Ring" "Amulet"
+    Class "Ring" "Amulet" "Belt"
     UnidentifiedItemTier >= 3
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow
@@ -1049,7 +1071,7 @@ Show
     Class "Ring" "Amulet"
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow
-    SetFontSize 15
+    SetFontSize 17
     SetTextColor 255 215 0 255
     SetBorderColor 255 215 0 255
     SetBackgroundColor 40 30 0 255
@@ -1058,7 +1080,7 @@ Show
 Show
     Identified False
     Rarity Rare
-    UnidentifiedItemTier >= 1
+    UnidentifiedItemTier >= 4
     Class "Maces" "Focus" "Crossbows" "Quivers" "Bows" "Quarterstaves" "Spears" "Wands" "Sceptres"
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow
@@ -1185,10 +1207,10 @@ Show
     Rarity Rare
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow Temp
-    SetFontSize 13
-    SetTextColor 200 160 50 220
-    SetBorderColor 200 160 50 150
-    SetBackgroundColor 30 20 0 200
+    SetFontSize 15
+    SetTextColor 235 200 50 255
+    SetBorderColor 235 200 50 255
+    SetBackgroundColor 0 0 0 255
 
 # Identified Catch-All
 Show
@@ -1196,66 +1218,66 @@ Show
     Rarity Rare
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow Temp
-    SetFontSize 15
-    SetTextColor 200 160 50 150
-    SetBorderColor 200 160 50 150
-    SetBackgroundColor 30 20 0 150
+    SetFontSize 14
+    SetTextColor 200 160 50 220
+    SetBorderColor 200 160 50 220
+    SetBackgroundColor 30 20 0 220
+    SetBackgroundColor 30 20 0 220
 
 #===============================================================================================================
 #
-#   Section - Gear - Crafting Bases
+#   Section - Gear - Class Crafting Bases - Stuff I want to possibly Wear
 #
 #---------------------------------------------------------------------------------------------------------------
 
-# Unidentified Magic Weapons - iLvl 80+
-#Show
-#    Rarity Magic
-#    Corrupted False
-#    Identified False
-#    Class "Quarterstave"
-#    ItemLevel >= 80
-#    UnidentifiedItemTier >= 3
-#    MinimapIcon 2 Blue Square
-#    SetFontSize 18
-#    SetTextColor 120 120 210 255
-#    SetBorderColor 120 120 210 255
-#    SetBackgroundColor 25 25 50 255
+# Unidentified Magic Weapons
+# Show T3 Wands
+Show
+    Rarity Magic Rare
+    Corrupted False
+    Identified False
+    BaseType "Attuned Wand" "Siphoning Wand" "Galvanic Wand" "Dueling Wand"
+    AreaLevel < 78
+    ItemLevel > 74
+    MinimapIcon 2 Blue Square
+    SetFontSize 18
+    SetTextColor 120 120 210 255
+    SetBorderColor 120 120 210 255
+    SetBackgroundColor 25 25 50 255
 
-# Unidentified Magic - iLvl 80+
-# Pure EnergyShield/Evasion Only Gear
-#Show
-#    Rarity Magic
-#    Corrupted False
-#    Identified False
-#    Class "Body Armour" "Helmets" "Gloves" "Boots"
-#    ItemLevel >= 80
-#    UnidentifiedItemTier >= 3
-#    BaseArmour <= 1
-#    BaseEvasion >= 1
-#    BaseEnergyShield >= 1
-#    MinimapIcon 2 Blue Square
-#    SetFontSize 16
-#    SetTextColor 100 100 175 255
-#    SetBorderColor 100 100 175 255
-#    SetBackgroundColor 25 25 50 255
+# Unidentified Magic Weapons
+# Show T3 Shrine Sceptre
+Show
+    Rarity Magic Rare
+    BaseType "Shrine Sceptre"
+    Corrupted False
+    Identified False
+    BaseType "Attuned Wand" "Siphoning Wand" "Galvanic Wand" "Dueling Wand"
+    AreaLevel < 78
+    ItemLevel > 74
+    MinimapIcon 2 Blue Square
+    SetFontSize 18
+    SetTextColor 120 120 210 255
+    SetBorderColor 120 120 210 255
+    SetBackgroundColor 25 25 50 255
 
-# Unidentified Magic - iLvl 75+
-# No Armor Gloves Only Gear
-#Show
-#    Rarity Magic
-#    Corrupted False
-#    Identified False
-#    Class "Gloves" 
-#    ItemLevel >= 75
-#    UnidentifiedItemTier >= 3
-#    BaseArmour <= 1
-#   #BaseEvasion >= 1
-#   #BaseEnergyShield <= 1
-#    MinimapIcon 2 Blue Square
-#    SetFontSize 16
-#    SetTextColor 100 100 175 255
-#    SetBorderColor 100 100 175 255
-#    SetBackgroundColor 25 25 50 255
+# Unidentified Magic Gear
+# Show ES Gear
+Show
+    Rarity Magic Rare
+    Corrupted False
+    Identified False
+    Class "Body Armour" "Helmets" "Gloves" "Boots"
+    UnidentifiedItemTier >= 4
+    ItemLevel > 74
+    BaseArmour <= 1
+    BaseEvasion <= 1
+    BaseEnergyShield >= 1
+    MinimapIcon 2 Blue Square
+    SetFontSize 16
+    SetTextColor 100 100 175 255
+    SetBorderColor 100 100 175 255
+    SetBackgroundColor 25 25 50 255
 
 #===============================================================================================================
 #
@@ -1288,12 +1310,12 @@ Show
     SetBorderColor 120 120 210 255
     SetBackgroundColor 10 5 40 255
 
-# Rare Ring/Amulet/Belt - ItemLevel 82 Magic Bases
+# Rare Ring/Amulet/Belt
 Show
     Rarity Magic
     Identified False
     Corrupted False
-    UnidentifiedItemTier >= 5
+    UnidentifiedItemTier >= 4
     Class "Ring" "Amulet" "Belt" 
     PlayEffect Blue Temp
     MinimapIcon 2 Blue Cross
@@ -1307,7 +1329,7 @@ Show
     Rarity Magic
     Identified False
     Corrupted False
-    UnidentifiedItemTier >= 5
+    UnidentifiedItemTier >= 4
     Class "Staves" "Wands" "Sceptres
     PlayEffect Blue Temp
     MinimapIcon 2 Blue Cross
@@ -1322,13 +1344,13 @@ Show
 #
 #---------------------------------------------------------------------------------------------------------------
 
-# Selling Magic Bases - iLvl 80+
+# Selling Magic Bases
 Show
     Rarity Magic
     Corrupted False
     Identified False
     UnidentifiedItemTier >= 4
-    ItemLevel >= 80
+    ItemLevel >= 78
     MinimapIcon 2 Blue Diamond
     SetFontSize 18
     SetTextColor 160 160 255 255
@@ -1468,11 +1490,32 @@ Show
 #
 #---------------------------------------------------------------------------------------------------------------
 
+# Socketed Salvage (T14+ Maps)
+Show
+    Sockets > 2
+    Class "Helmets" "Boots" "Gloves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
+    Rarity Normal Magic Rare
+    SetFontSize 15
+    SetTextColor 110 110 110 255
+    SetBorderColor 110 110 110 255
+    SetBackgroundColor 25 25 25 200
+
+# Quality Salvage (T14+ Maps)
+Show
+    Quality >= 10
+    Class "Helmets" "Boots" "Gloves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
+    Rarity Normal Magic Rare
+    SetFontSize 15
+    SetTextColor 110 110 110 255
+    SetBorderColor 110 110 110 255
+    SetBackgroundColor 25 25 25 200
+
 # Socketed Salvage
 Show
-    Sockets > 0
-    Class "Helmets" "Boots" "Gloves" "Staves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
-    Rarity Normal Magic
+    Sockets > 2
+    AreaLevel < 78
+    Class "Helmets" "Boots" "Gloves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
+    Rarity Normal Magic Rare
     SetFontSize 15
     SetTextColor 110 110 110 255
     SetBorderColor 110 110 110 255
@@ -1480,9 +1523,10 @@ Show
 
 # Quality Salvage
 Show
-    Quality >= 6
-    Class "Helmets" "Boots" "Gloves" "Staves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
-    Rarity Normal Magic
+    Quality >= 3
+    AreaLevel < 78
+    Class "Helmets" "Boots" "Gloves" "Wands" "Talismans" "Daggers" "Claws" "Spears" "Bucklers"
+    Rarity Normal Magic Rare
     SetFontSize 15
     SetTextColor 110 110 110 255
     SetBorderColor 110 110 110 255

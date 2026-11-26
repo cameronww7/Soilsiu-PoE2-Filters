@@ -56,7 +56,7 @@
 #    SetBackgroundColor 0 0 0 255
 
 #Show
-#    BaseType "Runeforged Sirenscale Gloves" "Sirenscale Gloves" "Sekhema Sandals" "Rawhide Belt"
+#    BaseType "Sirenscale Gloves" "Sekhema Sandals" "Rawhide Belt" "Vile Robe"
 #    Identified False
 #    MinimapIcon 1 Green Star
 #    PlayEffect Green Temp
@@ -254,24 +254,35 @@ Show
 # Useful
 Show
     Class "Stackable Currency"
-    BaseType "Orb of Alchemy" "Regal Orb" "Orb of Chance" "Exotic Coinage" "Artificer's Orb" "Greater Orb of Transmutation" "Greater Orb of Augmentation" "Lesser Jeweller's Orb"
+    BaseType "Orb of Alchemy" "Regal Orb" "Orb of Chance" "Exotic Coinage" "Greater Orb of Transmutation" "Greater Orb of Augmentation"
     PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Raindrop
     SetFontSize 30
-    SetTextColor 150 210 0 255
-    SetBorderColor 150 210 0 255
-    SetBackgroundColor 55 75 25 225
+    SetTextColor 160 240 60 255
+    SetBorderColor 160 240 60 255
+    SetBackgroundColor 70 50 45 255
 
 # Scrap
 Show
     Class "Stackable Currency"
-    BaseType "Armourer's Scrap" "Blacksmith's Whetstone" "Arcanist's Etcher" "Orb of Transmutation" "Orb of Augmentation" 
+    BaseType "Armourer's Scrap" "Blacksmith's Whetstone" "Arcanist's Etcher" "Artificer's Orb"
     PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Raindrop
     SetFontSize 30
-    SetTextColor 160 190 60 255
-    SetBorderColor 160 190 60 255
-    SetBackgroundColor 40 70 15 225
+    SetTextColor 160 200 60 240
+    SetBorderColor 160 200 60 240
+    SetBackgroundColor 100 100 100 180
+
+# Scrap
+Show
+    Class "Stackable Currency"
+    BaseType "Orb of Transmutation" "Orb of Augmentation" "Lesser Jeweller's Orb"
+    PlayEffect Yellow Temp
+    MinimapIcon 2 Yellow Raindrop
+    SetFontSize 30
+    SetTextColor 160 170 60 240
+    SetBorderColor 160 170 60 240
+    SetBackgroundColor 40 70 15 255
 
 # Shard
 Show
@@ -280,15 +291,15 @@ Show
     PlayEffect Yellow Temp
     MinimapIcon 2 Yellow Raindrop
     SetFontSize 30
-    SetTextColor 150 170 60 235
-    SetBorderColor 150 170 60 235
-    SetBackgroundColor 35 30 5 200
+    SetTextColor 140 170 40 240
+    SetBorderColor 140 170 40 240
+    SetBackgroundColor 30 30 10 255
 
 # Wisdom
 Show
     Class "Stackable Currency"
     BaseType "Scroll of Wisdom"
-    SetFontSize 30
+    SetFontSize 25
     SetTextColor 190 170 120 200
     SetBorderColor 190 170 120 200
     SetBackgroundColor 0 0 0 200
@@ -741,9 +752,9 @@ Show
     PlayAlertSound 2 50
     PlayEffect Cyan Temp
     MinimapIcon 2 Cyan Triangle
-    SetFontSize 30
-    SetTextColor 70 120 70 255
-    SetBorderColor 70 120 70 255
+    SetFontSize 25
+    SetTextColor 90 160 90 255
+    SetBorderColor 90 160 90 255
     SetBackgroundColor 15 15 15 255
 
 # Base
@@ -752,9 +763,9 @@ Show
     PlayAlertSound 2 50
     PlayEffect Cyan Temp
     MinimapIcon 2 Cyan Raindrop
-    SetFontSize 30
-    SetTextColor 60 100 60 255
-    SetBorderColor 60 100 60 255
+    SetFontSize 25
+    SetTextColor 90 160 90 255
+    SetBorderColor 90 160 90 255
     SetBackgroundColor 15 15 15 255
 
 #===============================================================================================================
@@ -802,9 +813,9 @@ Show
     PlayEffect Cyan Temp
     PlayAlertSound 3 100
     MinimapIcon 2 Cyan Raindrop
-    SetFontSize 30
-    SetTextColor 10 80 80 255
-    SetBorderColor 0 0 0 255
+    SetFontSize 25
+    SetTextColor 25 120 120 255
+    SetBorderColor 25 120 120 255
     SetBackgroundColor 0 5 10 255
 
 #===============================================================================================================
@@ -832,52 +843,189 @@ Show
 # Life Flask - Quality (priority show)
 Show
     Class "Life Flasks"
-    BaseType "Ultimate Life Flask"
     Quality >= 1
     PlayAlertSound 15 200
     PlayEffect Red
     MinimapIcon 1 Red Moon
-    SetFontSize 30
+    SetFontSize 18
     SetTextColor 255 80 80 255
     SetBorderColor 255 80 80 255
     SetBackgroundColor 65 0 0 255
 
-# Life Flask - All Ultimate
-Show
-    Class "Life Flasks"
-    Identified False
-    Rarity Magic
-    BaseType "Ultimate Life Flask"
-    PlayEffect Red Temp
-    MinimapIcon 2 Red Moon
-    SetFontSize 30
-    SetTextColor 200 50 50 255
-    SetBorderColor 200 50 50 255
-    SetBackgroundColor 45 0 0 255
-
 # Mana Flask - Quality (priority show)
 Show
     Class "Mana Flasks"
-    BaseType "Ultimate Mana Flask"
     Quality >= 1
     PlayAlertSound 15 200
     PlayEffect Blue
     MinimapIcon 1 Blue Moon
-    SetFontSize 30
+    SetFontSize 18
     SetTextColor 80 120 255 255
     SetBorderColor 80 120 255 255
     SetBackgroundColor 0 5 65 255
 
-# Mana Flask - AreaLevel 78+ only
+# ------------------------------------
+
 Show
-    Class "Mana Flasks"
-    Identified False
-    Rarity Magic
-    BaseType "Ultimate Mana Flask"
-    AreaLevel < 78
-    PlayEffect Blue Temp
-    MinimapIcon 2 Blue Moon
-    SetFontSize 30
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Medium"
+	AreaLevel <= 8
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Greater"
+	AreaLevel <= 15
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Grand"
+	AreaLevel <= 22
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Giant"
+	AreaLevel <= 29
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Colossal"
+	AreaLevel <= 39
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Gargantuan"
+	AreaLevel <= 49
+	SetFontSize 18
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Transcendent"
+	AreaLevel <= 59
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+Show
+	Class == "Life Flasks"
+	Class "Life Flasks"
+	BaseType "Ultimate"
+	AreaLevel <= 65
+    SetFontSize 15
+    SetTextColor 200 50 50 255
+    SetBorderColor 200 50 50 255
+    SetBackgroundColor 45 0 0 255
+
+#------------------------------------
+#   [3302] Mana flasks
+#------------------------------------
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Medium"
+	AreaLevel <= 8
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Greater"
+	AreaLevel <= 15
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Grand"
+	AreaLevel <= 22
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Giant"
+	AreaLevel <= 29
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Colossal"
+	AreaLevel <= 39
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Gargantuan"
+	AreaLevel <= 49
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Transcendent"
+	AreaLevel <= 59
+    SetFontSize 15
+    SetTextColor 50 100 200 255
+    SetBorderColor 50 100 200 255
+    SetBackgroundColor 0 5 50 255
+
+Show
+	Class == "Mana Flasks"
+	Class "Mana Flasks"
+	BaseType "Ultimate"
+	AreaLevel <= 65
+    SetFontSize 15
     SetTextColor 50 100 200 255
     SetBorderColor 50 100 200 255
     SetBackgroundColor 0 5 50 255
@@ -1058,7 +1206,7 @@ Show
 Show
     Identified False
     Rarity Rare
-    UnidentifiedItemTier >= 1
+    UnidentifiedItemTier >= 2
     Class "Maces" "Focus" "Crossbows" "Quivers" "Bows" "Quarterstaves" "Spears" "Wands" "Sceptres"
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow
@@ -1186,9 +1334,9 @@ Show
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow Temp
     SetFontSize 30
-    SetTextColor 200 160 50 220
-    SetBorderColor 200 160 50 150
-    SetBackgroundColor 30 20 0 200
+    SetTextColor 235 200 50 255
+    SetBorderColor 235 200 50 255
+    SetBackgroundColor 0 0 0 255
 
 # Identified Catch-All
 Show
@@ -1196,7 +1344,7 @@ Show
     Rarity Rare
     MinimapIcon 1 Yellow Cross
     PlayEffect Yellow Temp
-    SetFontSize 30
+    SetFontSize 28
     SetTextColor 200 160 50 150
     SetBorderColor 200 160 50 150
     SetBackgroundColor 30 20 0 150
@@ -1308,7 +1456,7 @@ Show
     Rarity Magic
     Identified False
     Corrupted False
-    UnidentifiedItemTier >= 1
+    UnidentifiedItemTier >= 2
     Class "Ring" "Amulet" "Belt" 
     PlayEffect Blue Temp
     MinimapIcon 2 Blue Cross
@@ -1322,7 +1470,7 @@ Show
     Rarity Magic
     Identified False
     Corrupted False
-    UnidentifiedItemTier >= 1
+    UnidentifiedItemTier >= 2
     Class "Staves" "Wands" "Sceptres
     PlayEffect Blue Temp
     MinimapIcon 2 Blue Cross
